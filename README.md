@@ -21,7 +21,7 @@ Learning to code, building projects, and growing one step at a time.
 -  Learning Python and programming fundamentals.
 -  Learning HTML, CSS and JavaScript.
 -  Building small projects to improve my skills.
--  Interested in Software Development, Backend Development and AI.
+-  Interested in Web Developement, Backend Development and AI.
 -  Always curious to learn new technologies.
 - India.
 
