@@ -5,7 +5,7 @@
 
 ###  Diploma Student in Computer Science Engineering
 
-**Aspiring Developer | Python Learner | Tech Enthusiast**
+**Aspiring Developer | Web Developement | Tech Enthusiast**
 
 Learning to code, building projects, and growing one step at a time.
 
@@ -19,7 +19,7 @@ Learning to code, building projects, and growing one step at a time.
 
 -  Currently pursuing a Diploma in Computer Science Engineering.
 -  Learning Python and programming fundamentals.
--  Exploring HTML, CSS and JavaScript.
+-  Learning HTML, CSS and JavaScript.
 -  Building small projects to improve my skills.
 -  Interested in Software Development, Backend Development and AI.
 -  Always curious to learn new technologies.
