@@ -3,8 +3,6 @@
 
 # Hey there! I'm Kanishk 
 
-###  Diploma Student in Computer Science Engineering
-
 **Aspiring Developer | Web Developement | Tech Enthusiast**
 
 Learning to code, building projects, and growing one step at a time.
@@ -16,8 +14,6 @@ Learning to code, building projects, and growing one step at a time.
 ---
 
 ##  About Me
-
--  Currently pursuing a Diploma in Computer Science Engineering.
 -  Learning Python and programming fundamentals.
 -  Learning HTML, CSS and JavaScript.
 -  Building small projects to improve my skills.
